@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+.coverage
+.pytest_cache/
+
+# Environment
+.env
+venv/
+.venv/
+
+# PaddleOCR model cache
+.paddleocr/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
