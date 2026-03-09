@@ -1,6 +1,6 @@
 # simple_ocr_bend
 
-API backend para extracción de datos de facturas dominicanas mediante OCR.  
+API backend para extracción de datos de facturas mediante OCR.  
 Construido con **FastAPI + PaddleOCR + OpenCV**.
 
 ---
